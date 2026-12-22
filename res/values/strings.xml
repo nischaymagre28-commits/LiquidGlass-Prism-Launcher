@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiquidGlass</string>
+    <string name="settings_title">Liquid Glass Settings</string>
+    <string name="mask_editor_title">Depth Mask Editor</string>
+    <string name="notif_service_label">Liquid Glass Notifications</string>
+</resources>

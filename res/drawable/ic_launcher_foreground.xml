@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep glass orb backdrop -->
+    <path
+        android:pathData="M0,0h108v108h-108z"
+        android:fillColor="#1A2639"/>
+    <!-- Ambient chromatic glow -->
+    <path
+        android:pathData="M54,18 A36,36 0 1,1 53.9,18 Z"
+        android:fillColor="#283C5C"
+        android:strokeWidth="2.5"
+        android:strokeColor="#88C8E8FF"/>
+    <!-- Inner rounded glass square -->
+    <path
+        android:pathData="M34,30 h40 a4,4 0 0,1 4,4 v40 a4,4 0 0,1 -4,4 h-40 a4,4 0 0,1 -4,-4 v-40 a4,4 0 0,1 4,-4 z"
+        android:fillColor="#33FFFFFF"
+        android:strokeWidth="2"
+        android:strokeColor="#B8FFFFFF"/>
+    <!-- 4 liquid glass launcher dots inside -->
+    <path android:pathData="M45,39 A6,6 0 1,1 44.9,39 Z" android:fillColor="#E8FFFFFF"/>
+    <path android:pathData="M63,39 A6,6 0 1,1 62.9,39 Z" android:fillColor="#E8D4F8FF"/>
+    <path android:pathData="M45,57 A6,6 0 1,1 44.9,57 Z" android:fillColor="#E8FFE8D4"/>
+    <path android:pathData="M63,57 A6,6 0 1,1 62.9,57 Z" android:fillColor="#E8FFFFFF"/>
+    <!-- Specular crescent highlight -->
+    <path
+        android:pathData="M28,44 A28,28 0 0,1 66,24"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeColor="#AAFFFFFF"/>
+</vector>

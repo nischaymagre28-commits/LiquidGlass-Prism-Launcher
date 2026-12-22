@@ -3,7 +3,7 @@
 Ultra-smooth, lightweight (`~109 KB`) Android **Liquid Glass UI** Launcher featuring real-time optical refraction, prismatic chromatic depth clock, animated monochrome glass icons, frosted widgets, water-drop animations, notifications, and a built-in depth lockscreen.
 
 ## Download APK
-Download the latest signed installable APK from **[Releases](../../releases/latest)** (`LiquidGlass-Launcher.apk`).
+Download the latest signed installable APK directly here: **[Download LiquidGlass-Launcher.apk](https://github.com/nischaymagre28-commits/LiquidGlass-Prism-Launcher/raw/main/apk/LiquidGlass-Launcher.apk)** (`109 KB`).
 
 > Supports **Android 8.0 (API 26)** through **Android 15/16 (API 35+)** · Signed with APK Signature Scheme V2 & V3.
 
